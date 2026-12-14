@@ -1,5 +1,7 @@
 # Juice Shop Performance Testing
 
+(IN PROGRESS)
+
 Load and stress testing for [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) 
 using [Locust](https://locust.io/), with CI/CD via Jenkins.
 
